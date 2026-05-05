@@ -65,7 +65,7 @@ This opens the GUI. You do not need to run any other scripts.
 
 ## Using the GUI
 
-![GUI screenshot placeholder](docs/screenshot.png)
+![GUI screenshot](docs/gui_screenshot.png)
 
 ### 1 — Set question counts
 
