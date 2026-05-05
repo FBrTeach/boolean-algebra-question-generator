@@ -99,17 +99,28 @@ The seed number is printed in the title of both PDFs so papers can always be mat
 ### Boolean Algebra
 Students are shown an unsimplified expression and must state each simplification step with the law used.
 
+![Boolean Algebra example](docs/example_boolean_algebra.png)
+
 ### Truth Tables
 Students complete the output column (and any intermediate columns) for all input combinations.
 
+![Truth Table example](docs/example_truth_table.png)
+
 ### Karnaugh Maps
-Students identify and circle the largest valid groups and write the simplified Boolean expression.
+Students identify and circle the largest valid groups and write the simplified expression for the circuit.
+
+![Karnaugh Map example](docs/example_kmap.png)
 
 ### Logic Gates
-Students are shown a circuit diagram and must complete the truth table for the circuit.
+Either given a Boolean expression to draw as a circuit, or shown a circuit diagram and asked to write the expression.
+
+![Logic Gates example 1](docs/example_logic_gates_1.png)
+![Logic Gates example 2](docs/example_logic_gates_2.png)
 
 ### D-Type Flip-Flops
 Students are shown CLK and D waveforms on a timing diagram and must draw the Q output.
+
+![D-Type Flip-Flop example](docs/example_d-type_flip-flop.png)
 
 ---
 
