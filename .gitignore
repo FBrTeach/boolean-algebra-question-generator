@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# Generated PDFs (output artefacts, not source)
+*.pdf
+
+# Local GUI settings (contains machine-specific paths)
+gui/settings.json
+
+# Claude Code
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini

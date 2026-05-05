@@ -1,0 +1,3 @@
+reportlab>=4.0
+schemdraw>=0.22
+Pillow>=10.0     # used by schemdraw for PNG export
