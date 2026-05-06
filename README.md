@@ -23,7 +23,6 @@ Each run produces two PDFs — a question paper and a full answer sheet — both
 - Python 3.10 or later
 - The packages listed in `requirements.txt`
 
-> **Note:** `matplotlib` is also required (used internally for rendering logic gate diagrams). It is pulled in automatically as a dependency of `schemdraw`.
 
 ---
 
