@@ -129,13 +129,22 @@ class LogicGateGenerator(QuestionGenerator):
         difficulty: Difficulty,
         rng: random.Random,
     ) -> list[Question]:
-        return [self._make_one(difficulty, rng) for _ in range(n)]
+        # Guarantee an even split; expr_to_circuit gets the extra if n is odd
+        n_circuit = n // 2
+        n_expr    = n - n_circuit
+        directions = ['circuit_to_expr'] * n_circuit + ['expr_to_circuit'] * n_expr
+        rng.shuffle(directions)
+        return [self._make_one(difficulty, rng, d) for d in directions]
 
-    def _make_one(self, difficulty: Difficulty, rng: random.Random) -> LogicGateQuestion:
+    def _make_one(
+        self,
+        difficulty: Difficulty,
+        rng: random.Random,
+        direction: Direction,
+    ) -> LogicGateQuestion:
         variables = list(_VARS[difficulty])
         rng.shuffle(variables)
-        expr      = _random_gate_expr(variables, rng, _GATE_RANGE[difficulty])
-        direction = rng.choice(['expr_to_circuit', 'circuit_to_expr'])
+        expr = _random_gate_expr(variables, rng, _GATE_RANGE[difficulty])
         return LogicGateQuestion(
             difficulty=difficulty,
             marks=max(1, count_gates(expr) // 2),

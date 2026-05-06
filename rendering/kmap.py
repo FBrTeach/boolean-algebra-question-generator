@@ -200,7 +200,7 @@ def render_kmap(q: KarnaughMapQuestion, is_answer: bool) -> list:
 
     if not is_answer:
         flowables.append(Paragraph(
-            "Using the Karnaugh Map below, find the minimal Sum of Products (SOP) expression.",
+            "Use this Karnaugh map to find the simplified expression for this circuit.",
             STYLE_QUESTION,
         ))
         flowables.append(Paragraph(marks_str(q.marks), STYLE_MARKS))
@@ -208,7 +208,7 @@ def render_kmap(q: KarnaughMapQuestion, is_answer: bool) -> list:
         flowables.append(KMapDrawing(q.n_vars, q.var_names, q.minterms, None))
         flowables.append(Spacer(1, 0.2 * cm))
         flowables.append(Paragraph(
-            "Minimal SOP expression: ___________________________________",
+            "Simplified expression: ___________________________________",
             STYLE_BODY,
         ))
     else:
@@ -220,7 +220,7 @@ def render_kmap(q: KarnaughMapQuestion, is_answer: bool) -> list:
         if groups_desc:
             flowables.append(Paragraph(groups_desc, STYLE_BODY))
         answer_sym = to_symbol(q.answer_expr)
-        flowables.append(Paragraph(f"Minimal SOP: <b>{answer_sym}</b>", STYLE_BODY))
+        flowables.append(Paragraph(f"Simplified expression: <b>{answer_sym}</b>", STYLE_BODY))
 
     flowables.append(Spacer(1, 0.5 * cm))
     return flowables

@@ -128,15 +128,11 @@ class _TimingDiagram(Flowable):
         x0 = _LABEL_W
         x1 = _LABEL_W + self._n_ticks * self._qc_w
 
-        c.setFillColor(_COL_BLANK_FILL)
-        c.setStrokeColor(_COL_BLANK_EDGE)
-        c.setLineWidth(0.5)
-        c.rect(x0, y_low, x1 - x0, _SIG_H, stroke=1, fill=1)
-
-        # Dashed guide at HIGH level so students know where to draw
+        # Dashed guide lines at LOW and HIGH levels so students know where to draw
         c.setStrokeColor(_COL_BLANK_EDGE)
         c.setLineWidth(0.3)
         c.setDash(3, 3)
+        c.line(x0, y_low, x1, y_low)
         c.line(x0, y_high, x1, y_high)
         c.setDash()
 
